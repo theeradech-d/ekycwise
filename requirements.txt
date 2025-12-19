@@ -5,6 +5,6 @@ python-multipart==0.0.6
 opencv-python-headless
 mediapipe
 psutil
-numpy
+numpy<2.0.0
 aiohttp
 pyinstaller
