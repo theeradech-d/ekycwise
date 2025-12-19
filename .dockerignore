@@ -1,0 +1,22 @@
+
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Logs
+logs/
+*.log
+test/output.txt
+
+# System
+.DS_Store

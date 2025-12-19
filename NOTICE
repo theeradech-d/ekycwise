@@ -1,0 +1,16 @@
+
+NOTICE
+
+This product includes third-party open source software:
+
+1. MediaPipe
+   Copyright © Google LLC
+   Licensed under the Apache License, Version 2.0
+   https://github.com/google-ai-edge/mediapipe
+
+2. FastAPI
+   Licensed under the MIT License
+   https://github.com/fastapi/fastapi
+
+These third-party components are distributed under their respective licenses.
+This project does not modify or relicense any third-party software.

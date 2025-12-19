@@ -1,0 +1,10 @@
+
+fastapi==0.104.1
+uvicorn==0.23.2
+python-multipart==0.0.6
+opencv-python-headless
+mediapipe
+psutil
+numpy
+aiohttp
+pyinstaller

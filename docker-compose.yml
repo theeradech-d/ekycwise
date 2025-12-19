@@ -1,0 +1,12 @@
+name: detection
+services:
+  detection-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs:/app/logs
+    environment:
+      - API_KEY=${API_KEY:-user123}
+      - ADMIN_API_KEY=${ADMIN_API_KEY:-admin123}
+    restart: unless-stopped
