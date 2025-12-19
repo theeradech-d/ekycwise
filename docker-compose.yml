@@ -1,6 +1,5 @@
-name: detection
 services:
-  detection-api:
+  ekycwise:
     build: .
     ports:
       - "8000:8000"

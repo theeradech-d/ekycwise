@@ -34,7 +34,8 @@ RUN pyinstaller --onefile --name main \
     --hidden-import=uvicorn.lifespan.on \
     --hidden-import=multipart \
     --hidden-import=mediapipe \
-    main.py
+    --paths=src \
+    src/main.py
 
 # Stage 2: Runner (Clean Image)
 FROM python:3.9-slim
